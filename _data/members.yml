@@ -196,3 +196,33 @@
   affiliation:
   email: "jko1661@soongsil.ac.kr"
   link: 
+
+- name:
+    en: "Seongmin Park"
+    ko: "박성민"
+  type: undergrad
+  img:
+  gender: man
+  affiliation:
+  email:
+  link:
+
+- name:
+    en: "Hyerin Jeon"
+    ko: "전혜린"
+  type: undergrad
+  img:
+  gender: woman
+  affiliation:
+  email:
+  link:
+
+- name:
+    en: "Sion Choi"
+    ko: "최시온"
+  type: undergrad
+  img:
+  gender: woman
+  affiliation:
+  email:
+  link: 
